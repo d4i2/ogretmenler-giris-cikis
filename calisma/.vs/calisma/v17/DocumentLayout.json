@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\Ogretmenler Sorgu\\calisma\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59C58CF2-3633-4765-89A1-463D00A7008A}|calisma\\calisma.csproj|c:\\users\\user\\desktop\\ogretmenler sorgu\\calisma\\calisma\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C58CF2-3633-4765-89A1-463D00A7008A}|calisma\\calisma.csproj|solutionrelative:calisma\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C58CF2-3633-4765-89A1-463D00A7008A}|calisma\\calisma.csproj|C:\\Users\\user\\Desktop\\Ogretmenler Sorgu\\calisma\\calisma\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{59C58CF2-3633-4765-89A1-463D00A7008A}|calisma\\calisma.csproj|solutionrelative:calisma\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Ogretmenler Sorgu\\calisma\\calisma\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "calisma\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Ogretmenler Sorgu\\calisma\\calisma\\MainWindow.xaml.cs",
+              "RelativeToolTip": "calisma\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA5wHEAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T23:33:13.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Ogretmenler Sorgu\\calisma\\calisma\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "calisma\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Ogretmenler Sorgu\\calisma\\calisma\\MainWindow.xaml",
+              "RelativeToolTip": "calisma\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-10T23:33:14.194Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
